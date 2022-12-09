@@ -20,8 +20,10 @@ Macchinetta と TERASOLUNA のバージョン対応関係は以下の通りで�
 | 1.6.1       | 5.5.1      |
 | 1.7.0       | 5.6.0      |
 | 1.7.2       | 5.6.2      |
+| 1.7.2.SP1   | 5.6.2.SP1  |
 | 1.8.0       | 5.7.0      |
-
+| 1.8.1       | 5.7.1      |
+| 1.8.1.SP1   | 5.7.1.SP1  |
 
 注:
 
@@ -30,6 +32,7 @@ Macchinetta と TERASOLUNA のバージョン対応関係は以下の通りで�
 
 ----
 
+* [1.8.0 (TERASOLUNA 5.7.0) → 1.8.1 (TERASOLUNA 5.7.1)](https://github.com/terasolunaorg/terasoluna-gfw/wiki/Migration-Guide-5.7.1_ja)
 * [1.7.2 (TERASOLUNA 5.6.2) → 1.8.0 (TERASOLUNA 5.7.0)](https://github.com/terasolunaorg/terasoluna-gfw/wiki/Migration-Guide-5.7.0_ja)
 * 1.7.0 → 1.7.2
     * ステップ1: [1.7.0 (TERASOLUNA 5.6.0) → (TERASOLUNA 5.6.1)](https://github.com/terasolunaorg/terasoluna-gfw/wiki/Migration-Guide-5.6.1_ja)
